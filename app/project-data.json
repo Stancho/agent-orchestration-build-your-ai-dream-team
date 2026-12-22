@@ -1,0 +1,43 @@
+{
+  "projects": [
+    {
+      "name": "Octocat Onboarding Guide",
+      "owner": "Mona Lisa",
+      "status": "On track",
+      "recentActivity": "Published the second draft of the setup checklist.",
+      "priority": "Medium",
+      "summary": "A step-by-step guide that helps new contributors get their first pull request merged."
+    },
+    {
+      "name": "Release Automation",
+      "owner": "Hubert Robot",
+      "status": "At risk",
+      "recentActivity": "Flaky deploy step delayed the last two test releases.",
+      "priority": "High",
+      "summary": "Automates tagging and publishing so releases take minutes instead of hours."
+    },
+    {
+      "name": "Accessibility Audit",
+      "owner": "Jamal Rivers",
+      "status": "Blocked",
+      "recentActivity": "Waiting on design approval for the new color palette.",
+      "priority": "High",
+      "summary": "Checks every page against WCAG AA and tracks the fixes."
+    },
+    {
+      "name": "Docs Style Refresh",
+      "owner": "Priya Shah",
+      "status": "Completed",
+      "recentActivity": "Merged the final batch of heading and tone updates.",
+      "priority": "Low"
+    },
+    {
+      "name": "Community Newsletter",
+      "owner": "Sam Okafor",
+      "status": "On track",
+      "recentActivity": "Collected three contributor spotlights for next issue.",
+      "priority": "Low",
+      "summary": "A monthly update celebrating contributions and upcoming events."
+    }
+  ]
+}
